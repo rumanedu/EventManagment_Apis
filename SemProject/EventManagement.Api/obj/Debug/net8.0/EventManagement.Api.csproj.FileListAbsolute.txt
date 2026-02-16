@@ -1,0 +1,72 @@
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\appsettings.Development.json
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\appsettings.json
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\EventManagement.Api.staticwebassets.endpoints.json
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\EventManagement.Api.exe
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\EventManagement.Api.deps.json
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\EventManagement.Api.runtimeconfig.json
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\EventManagement.Api.dll
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\EventManagement.Api.pdb
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.csproj.AssemblyReference.cache
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.AssemblyInfoInputs.cache
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.AssemblyInfo.cs
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.csproj.CoreCompileInputs.cache
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\scopedcss\bundle\EventManagement.Api.styles.css
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\staticwebassets.build.json
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\staticwebassets.development.json
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\swae.build.ex.cache
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\EventMan.DA24F10A.Up2Date
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.dll
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\refint\EventManagement.Api.dll
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.pdb
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.genruntimeconfig.cache
+D:\MSCS\WebB_449\SemProject\EventManagement.Api\obj\Debug\net8.0\ref\EventManagement.Api.dll
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\appsettings.json
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\EventManagement.Api.staticwebassets.endpoints.json
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\EventManagement.Api.exe
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\EventManagement.Api.deps.json
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\EventManagement.Api.runtimeconfig.json
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\EventManagement.Api.dll
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\EventManagement.Api.pdb
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.csproj.AssemblyReference.cache
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.AssemblyInfoInputs.cache
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.AssemblyInfo.cs
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.csproj.CoreCompileInputs.cache
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\scopedcss\bundle\EventManagement.Api.styles.css
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\EventMan.DA24F10A.Up2Date
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.dll
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\refint\EventManagement.Api.dll
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.pdb
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\EventManagement.Api.genruntimeconfig.cache
+C:\Users\ruman\Desktop\Event managment 2\SemProject\SemProject\EventManagement.Api\obj\Debug\net8.0\ref\EventManagement.Api.dll
